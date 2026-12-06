@@ -2,7 +2,7 @@
   "app": "Деньги Monee",
   "timezone": "Уфа (UTC+5)",
   "rates": {
-    "ok": true,
+    "ok": false,
     "source": "ЦБ РФ (cbr-xml-daily.ru)",
     "date": "2026-12-05",
     "prev_date": "2026-12-04",
@@ -34,10 +34,10 @@
   "calendar": {
     "ok": true,
     "source": "Производственный календарь РФ (isdayoff.ru)",
-    "today": "2026-12-05",
+    "today": "2026-12-06",
     "today_is_workday": false,
     "today_is_short": false,
-    "tomorrow_is_workday": false,
+    "tomorrow_is_workday": true,
     "month": "2026-12",
     "workdays_in_month": 22,
     "workdays_left": 18,
@@ -61,7 +61,7 @@
         "name": "Международный женский день"
       }
     ],
-    "fetched_at": "2026-12-05T13:42:12+05:00"
+    "fetched_at": "2026-12-06T13:28:35+05:00"
   },
-  "updated_at": "2026-12-05T13:42:12+05:00"
+  "updated_at": "2026-12-06T13:28:35+05:00"
 }
