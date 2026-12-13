@@ -29,15 +29,15 @@
         "change": -0.183
       }
     ],
-    "fetched_at": "2026-12-12T20:17:14+05:00"
+    "fetched_at": "2026-12-13T19:03:55+05:00"
   },
   "calendar": {
     "ok": true,
     "source": "Производственный календарь РФ (isdayoff.ru)",
-    "today": "2026-12-12",
+    "today": "2026-12-13",
     "today_is_workday": false,
     "today_is_short": false,
-    "tomorrow_is_workday": false,
+    "tomorrow_is_workday": true,
     "month": "2026-12",
     "workdays_in_month": 22,
     "workdays_left": 13,
@@ -61,7 +61,7 @@
         "name": "Международный женский день"
       }
     ],
-    "fetched_at": "2026-12-12T20:17:15+05:00"
+    "fetched_at": "2026-12-13T19:03:56+05:00"
   },
-  "updated_at": "2026-12-12T20:17:15+05:00"
+  "updated_at": "2026-12-13T19:03:56+05:00"
 }
