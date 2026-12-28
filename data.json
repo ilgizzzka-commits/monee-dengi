@@ -4,43 +4,43 @@
   "rates": {
     "ok": true,
     "source": "ЦБ РФ (cbr-xml-daily.ru)",
-    "date": "2026-12-26",
-    "prev_date": "2026-12-25",
+    "date": "2026-12-29",
+    "prev_date": "2026-12-26",
     "items": [
       {
         "code": "CNY",
         "name": "Юань",
-        "value": 12.2364,
-        "prev": 12.2587,
-        "change": -0.0223
+        "value": 12.264,
+        "prev": 12.2364,
+        "change": 0.0276
       },
       {
         "code": "USD",
         "name": "Доллар",
-        "value": 81.904,
-        "prev": 82.0458,
-        "change": -0.1418
+        "value": 81.9726,
+        "prev": 81.904,
+        "change": 0.0686
       },
       {
         "code": "EUR",
         "name": "Евро",
-        "value": 87.5963,
-        "prev": 87.6085,
-        "change": -0.0122
+        "value": 87.6697,
+        "prev": 87.5963,
+        "change": 0.0734
       }
     ],
-    "fetched_at": "2026-12-28T12:39:26+05:00"
+    "fetched_at": "2026-12-29T01:29:16+05:00"
   },
   "calendar": {
     "ok": true,
     "source": "Производственный календарь РФ (isdayoff.ru)",
-    "today": "2026-12-28",
+    "today": "2026-12-29",
     "today_is_workday": true,
     "today_is_short": false,
     "tomorrow_is_workday": true,
     "month": "2026-12",
     "workdays_in_month": 22,
-    "workdays_left": 3,
+    "workdays_left": 2,
     "next_holidays": [
       {
         "from": "2026-12-31",
@@ -61,7 +61,7 @@
         "name": "Международный женский день"
       }
     ],
-    "fetched_at": "2026-12-28T12:39:27+05:00"
+    "fetched_at": "2026-12-29T01:29:17+05:00"
   },
-  "updated_at": "2026-12-28T12:39:27+05:00"
+  "updated_at": "2026-12-29T01:29:17+05:00"
 }
