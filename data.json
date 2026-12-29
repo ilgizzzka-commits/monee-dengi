@@ -4,35 +4,35 @@
   "rates": {
     "ok": true,
     "source": "ЦБ РФ (cbr-xml-daily.ru)",
-    "date": "2026-12-29",
-    "prev_date": "2026-12-26",
+    "date": "2026-12-30",
+    "prev_date": "2026-12-29",
     "items": [
       {
         "code": "CNY",
         "name": "Юань",
-        "value": 12.264,
-        "prev": 12.2364,
-        "change": 0.0276
+        "value": 12.2955,
+        "prev": 12.264,
+        "change": 0.0315
       },
       {
         "code": "USD",
         "name": "Доллар",
-        "value": 81.9726,
-        "prev": 81.904,
-        "change": 0.0686
+        "value": 82.081,
+        "prev": 81.9726,
+        "change": 0.1084
       },
       {
         "code": "EUR",
         "name": "Евро",
-        "value": 87.6697,
-        "prev": 87.5963,
-        "change": 0.0734
+        "value": 87.6379,
+        "prev": 87.6697,
+        "change": -0.0318
       }
     ],
-    "fetched_at": "2026-12-29T12:51:09+05:00"
+    "fetched_at": "2026-12-29T22:38:35+05:00"
   },
   "calendar": {
-    "ok": true,
+    "ok": false,
     "source": "Производственный календарь РФ (isdayoff.ru)",
     "today": "2026-12-29",
     "today_is_workday": true,
@@ -63,5 +63,5 @@
     ],
     "fetched_at": "2026-12-29T12:51:11+05:00"
   },
-  "updated_at": "2026-12-29T12:51:11+05:00"
+  "updated_at": "2026-12-29T22:38:56+05:00"
 }
